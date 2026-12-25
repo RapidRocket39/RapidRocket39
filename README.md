@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey, I'm RapidRocket39 ☕
 
-<!--
-**RapidRocket39/RapidRocket39** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+There is no place like ~. Computer engineering student.
 
-Here are some ideas to get you started:
+Hi all, I'm a security researcher. Speaks Swedish, Arabic & a bit of Bulgarian. Into birdwatching and cooking. 📝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `C#` · `Swift & iOS` · `C` · `Elixir` · `Go & PostgreSQL` · `PHP` · `Python & SQL`
+
+**Fun fact:** I enjoy reading other people's dotfiles.
+
+**A few things about me:** Computer engineering student · TypeScript, React & Node.js.
+
+**Languages:** Native Malay, conversational Japanese
+
+**Interests:** databases and side projects
